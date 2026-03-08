@@ -17,7 +17,7 @@ Wenn du dieses AppImage startest, führt das enthaltene Skript folgende Schritte
 
     Doppelte Sicherung: Die Infos werden in die Zwischenablage kopiert und als System_Info_Forum.txt auf deinem Schreibtisch gespeichert.
 
-    Voraussetzungen
+Voraussetzungen
 
     Ein Linux-System mit einer grafischen Oberfläche.
 
